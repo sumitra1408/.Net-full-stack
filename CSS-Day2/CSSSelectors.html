@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors - Course Information</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* 2. Element Selector */
+        p {
+            color: darkgreen;
+            font-size: 17px;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: blue;
+            text-align: center;
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        /* 4. Class Selector */
+        .course-box {
+            background-color: lightyellow;
+            padding: 15px;
+            margin: 10px;
+            border: 2px solid orange;
+        }
+
+        /* 5. Grouping Selector */
+        h1, h2 {
+            font-family: Georgia, serif;
+        }
+
+        /* 6. Descendant Selector */
+        div p {
+            color: darkblue;
+        }
+
+        /* 7. Child Selector */
+        div > p {
+            font-weight: bold;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: red;
+            font-style: italic;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            letter-spacing: 1px;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            background-color: lightyellow;
+            border: 2px solid orange;
+            padding: 8px;
+        }
+
+        /* 11. Pseudo-class Selectors */
+
+        /* Hover */
+        button:hover {
+            background-color: green;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Focus */
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+        }
+
+        /* First Child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Last Child */
+        li:last-child {
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Nth Child */
+        li:nth-child(2) {
+            background-color: lightgreen;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        /* 12. Pseudo-elements */
+
+        /* First Letter */
+        .description::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* First Line */
+        .description::first-line {
+            color: purple;
+        }
+
+        /* Before */
+        .course-box::before {
+            content: "COURSE DETAILS: ";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* After */
+        .course-box::after {
+            content: " - End of Course";
+            color: blue;
+            font-weight: bold;
+        }
+
+        /* Additional Styling */
+        body {
+            background-color: #f0f8ff;
+            margin: 20px;
+        }
+
+        .student-details {
+            background-color: white;
+            padding: 15px;
+            border: 2px solid black;
+        }
+
+        .registration {
+            background-color: lightcyan;
+            padding: 20px;
+            border: 2px solid teal;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Course Heading -->
+    <h1 id="main-heading">Course Information Webpage</h1>
+
+    <hr>
+
+    <!-- Course Description -->
+    <h2>About Our Courses</h2>
+
+    <p class="description">
+        We provide different technical courses for students.
+        These courses help students improve their programming
+        knowledge and develop technical skills.
+    </p>
+
+    <hr>
+
+    <!-- Course Information -->
+    <h2>Available Courses</h2>
+
+    <div class="course-box">
+        <h3>HTML and CSS</h3>
+        <p>
+            HTML is used to create webpage structure,
+            while CSS is used to design and style webpages.
+        </p>
+    </div>
+
+    <div class="course-box">
+        <h3>Python Programming</h3>
+        <p>
+            Python is a simple programming language
+            used in web development, automation and AI.
+        </p>
+    </div>
+
+    <div class="course-box">
+        <h3>Java Programming</h3>
+        <p>
+            Java is an object-oriented programming
+            language used to develop applications.
+        </p>
+    </div>
+
+    <hr>
+
+    <!-- Course List -->
+    <h2>Course List</h2>
+
+    <ul>
+        <li>HTML and CSS</li>
+        <li>Python Programming</li>
+        <li>Java Programming</li>
+        <li>JavaScript</li>
+        <li>MySQL Database</li>
+    </ul>
+
+    <hr>
+
+    <!-- Student Details -->
+    <h2>Student Details</h2>
+
+    <div class="student-details">
+
+        <p>Name: Sumitra Somepally</p>
+        <p>College: Gudlavalleru Engineering College</p>
+        <p>Department: Computer Science</p>
+        <p>Year: Fourth Year</p>
+
+    </div>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <h2>Course Registration</h2>
+
+    <div class="registration">
+
+        <form>
+
+            <label>Student Name:</label>
+            <input type="text" name="studentname"
+                   placeholder="Enter your name">
+
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email"
+                   placeholder="Enter your email">
+
+            <br><br>
+
+            <label>Select Course:</label>
+
+            <select name="course">
+                <option>HTML and CSS</option>
+                <option>Python Programming</option>
+                <option>Java Programming</option>
+                <option>JavaScript</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Register Now</button>
+
+            <button type="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+    <hr>
+
+    <!-- Links -->
+    <h2>Useful Links</h2>
+
+    <p>
+        Learn more about web development:
+        <a href="https://www.w3schools.com/"
+           target="_blank">W3Schools</a>
+    </p>
+
+    <p>
+        Learn programming:
+        <a href="https://www.geeksforgeeks.org/"
+           target="_blank">GeeksforGeeks</a>
+    </p>
+
+    <hr>
+
+    <center>
+        <h3>Thank You!</h3>
+        <p>End of CSS Selectors Task</p>
+    </center>
+
+</body>
+</html>
