@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Information Management</title>
+
+    <!-- Connecting CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Information Management</h1>
+        <p>JavaScript Fundamentals Practical Task</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Student Information -->
+        <section class="card">
+            <h2>Student Information</h2>
+
+            <div id="studentInfo" class="student-info">
+                <!-- JavaScript displays student details here -->
+            </div>
+        </section>
+
+        <!-- Student Names -->
+        <section class="card">
+            <h2>Student Names</h2>
+
+            <form id="addStudentForm">
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <button type="submit">Add Student</button>
+            </form>
+
+            <p id="studentCount"></p>
+
+            <ul id="studentList"></ul>
+        </section>
+
+        <!-- JavaScript Information -->
+        <section class="card">
+            <h2>JavaScript Concepts</h2>
+
+            <p>
+                This application demonstrates:
+            </p>
+
+            <ul>
+                <li>JavaScript Tokens</li>
+                <li>Variables and Hoisting</li>
+                <li>Data Types</li>
+                <li>Array Built-in Functions</li>
+            </ul>
+
+            <p class="note">
+                Press F12 and open the Console to see
+                the JavaScript outputs.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Developed using HTML, CSS and JavaScript</p>
+    </footer>
+
+    <!-- Connecting JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

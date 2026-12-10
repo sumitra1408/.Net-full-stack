@@ -1,0 +1,190 @@
+
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7f4;
+    color: #26352c;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #234b37;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d6e5d8;
+}
+
+/* Main container */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1e9e1;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.card h2 {
+    color: #286044;
+    margin-bottom: 20px;
+}
+
+/* Student information */
+.student-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.info-item {
+    background: #edf3ed;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.info-item small {
+    display: block;
+    color: #68756e;
+    margin-bottom: 5px;
+}
+
+.info-item strong {
+    overflow-wrap: anywhere;
+}
+
+/* Form */
+form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #cbd8cc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #286044;
+}
+
+/* Buttons */
+button {
+    background: #286044;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #193e2c;
+}
+
+/* Student list */
+#studentCount {
+    color: #286044;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+#studentList {
+    list-style: none;
+}
+
+#studentList li {
+    background: #f0f4ef;
+    padding: 12px 15px;
+    margin-bottom: 9px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#studentList li button {
+    background: #a34d43;
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+#studentList li button:hover {
+    background: #80362e;
+}
+
+/* Note */
+.note {
+    background: #eaf2eb;
+    padding: 15px;
+    border-left: 4px solid #286044;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #234b37;
+    color: white;
+}
+
+/* Mobile responsive */
+@media (max-width: 650px) {
+
+    .container {
+        width: 92%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .student-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .student-info {
+        grid-template-columns: 1fr;
+    }
+}
