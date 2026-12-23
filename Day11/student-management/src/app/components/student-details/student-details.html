@@ -1,0 +1,29 @@
+<p>student-details works!</p>
+@if (student) {
+  <section class="details-container">
+
+    <h2>Student Details</h2>
+
+    <div class="details-card">
+      <h3>{{ student.name }}</h3>
+
+      <p><strong>Student ID:</strong> {{ student.id }}</p>
+      <p><strong>Department:</strong> {{ student.department }}</p>
+      <p><strong>Email:</strong> {{ student.email }}</p>
+      <p><strong>Academic Year:</strong> {{ student.year }}</p>
+      <p><strong>Phone:</strong> {{ student.phone }}</p>
+
+      <a routerLink="/students" class="back-btn">
+        Back to Students
+      </a>
+    </div>
+
+  </section>
+} @else {
+  <section class="details-container">
+    <h2>Student Not Found</h2>
+    <a routerLink="/students" class="back-btn">
+      Back to Students
+    </a>
+  </section>
+}

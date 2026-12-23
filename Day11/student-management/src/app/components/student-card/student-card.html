@@ -1,0 +1,19 @@
+<div class="student-card">
+  <div class="avatar">
+    {{ student.name.charAt(0).toUpperCase() }}
+  </div>
+
+  <h3>{{ student.name }}</h3>
+
+  <p class="department">{{ student.department }}</p>
+
+  <p>{{ student.email }}</p>
+
+  <p>Year: {{ student.year }}</p>
+
+  <a
+    [routerLink]="['/students', student.id]"
+    class="details-btn">
+    View Details
+  </a>
+</div>

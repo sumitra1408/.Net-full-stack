@@ -1,0 +1,36 @@
+.details-container {
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.details-container h2 {
+  color: #172554;
+  text-align: center;
+}
+
+.details-card {
+  background: #f1f5f9;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.details-card h3 {
+  color: #2563eb;
+  font-size: 24px;
+}
+
+.details-card p {
+  padding: 8px 0;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 11px 20px;
+  background: #172554;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}

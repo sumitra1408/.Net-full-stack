@@ -1,0 +1,16 @@
+<section class="students-container">
+
+  <div class="heading">
+    <h1>Our Students</h1>
+    <p>Explore student profiles and academic information.</p>
+  </div>
+
+  <div class="student-grid">
+    @for (student of students; track student.id) {
+      <app-student-card [student]="student"></app-student-card>
+    }
+  </div>
+
+  <router-outlet></router-outlet>
+
+</section>

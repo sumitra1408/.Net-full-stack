@@ -1,0 +1,32 @@
+.about-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.about-container h1 {
+  text-align: center;
+  color: #172554;
+}
+
+.description {
+  text-align: center;
+  line-height: 1.8;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.about-card {
+  background: #f1f5f9;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.about-card h2 {
+  color: #2563eb;
+}
+
+.about-card li {
+  margin: 12px 0;
+}
