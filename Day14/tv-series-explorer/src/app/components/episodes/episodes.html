@@ -1,0 +1,46 @@
+<div class="container">
+  <h2 class="mb-4">Episodes</h2>
+
+  <div *ngIf="loading" class="alert alert-info">
+    Loading episodes...
+  </div>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="!loading && !errorMessage && episodes.length === 0"
+       class="alert alert-warning">
+    No episodes found.
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-6" *ngFor="let episode of episodes">
+      <div class="card h-100 shadow-sm">
+        <img
+          *ngIf="episode.image?.medium"
+          [src]="episode.image?.medium"
+          [alt]="episode.name"
+          class="card-img-top"
+          style="height: 200px; object-fit: cover;"
+        >
+
+        <div class="card-body">
+          <h5>{{ episode.name }}</h5>
+          <p>Season: {{ episode.season }}</p>
+          <p>Episode: {{ episode.number ?? 'Unknown' }}</p>
+          <p>Runtime: {{ episode.runtime | runtimeFormat }}</p>
+          <p>Air Date: {{ episode.airdate || 'Unknown' }}</p>
+
+          <p>
+            {{ episode.summary | shortDescription:150 }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a routerLink="/shows" class="btn btn-secondary mt-4">
+    Back to Shows
+  </a>
+</div>

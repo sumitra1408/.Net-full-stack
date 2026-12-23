@@ -1,0 +1,33 @@
+<div class="card h-100 shadow-sm">
+  <img
+    *ngIf="show.image?.medium"
+    [src]="show.image?.medium"
+    [alt]="show.name"
+    class="card-img-top"
+    style="height: 260px; object-fit: cover;"
+  >
+
+  <div class="card-body">
+    <h5 class="card-title">{{ show.name }}</h5>
+
+    <p>{{ show.genres | genreFormat }}</p>
+
+    <p>
+      Rating:
+      {{ show.rating?.average | ratingStatus }}
+    </p>
+
+    <p>{{ show.runtime | runtimeFormat }}</p>
+
+    <p>{{ show.status | showStatus }}</p>
+
+    <p>{{ show.summary | shortDescription:100 }}</p>
+
+    <a
+      [routerLink]="['/shows', show.id]"
+      class="btn btn-primary"
+    >
+      View Details
+    </a>
+  </div>
+</div>

@@ -1,0 +1,83 @@
+<div class="container">
+  <h2 class="mb-4">Explore TV Shows</h2>
+
+  <div class="row g-3 mb-4">
+    <div class="col-md-4">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Search show name"
+        [(ngModel)]="searchText"
+        (ngModelChange)="applyFilters()"
+      >
+    </div>
+
+    <div class="col-md-2">
+      <select class="form-select"
+        [(ngModel)]="selectedGenre"
+        (ngModelChange)="applyFilters()">
+        <option value="">All Genres</option>
+        <option *ngFor="let genre of genres" [value]="genre">
+          {{ genre }}
+        </option>
+      </select>
+    </div>
+
+    <div class="col-md-2">
+      <select class="form-select"
+        [(ngModel)]="selectedLanguage"
+        (ngModelChange)="applyFilters()">
+        <option value="">All Languages</option>
+        <option *ngFor="let language of languages" [value]="language">
+          {{ language }}
+        </option>
+      </select>
+    </div>
+
+    <div class="col-md-2">
+      <select class="form-select"
+        [(ngModel)]="selectedStatus"
+        (ngModelChange)="applyFilters()">
+        <option value="">All Statuses</option>
+        <option value="Running">Running</option>
+        <option value="Ended">Ended</option>
+        <option value="To Be Determined">To Be Determined</option>
+      </select>
+    </div>
+
+    <div class="col-md-2">
+      <select class="form-select"
+        [(ngModel)]="minimumRating"
+        (ngModelChange)="applyFilters()">
+        <option [ngValue]="0">All Ratings</option>
+        <option [ngValue]="6">6+</option>
+        <option [ngValue]="7">7+</option>
+        <option [ngValue]="8">8+</option>
+        <option [ngValue]="9">9+</option>
+      </select>
+    </div>
+  </div>
+
+  <button class="btn btn-secondary mb-4" (click)="resetFilters()">
+    Reset Filters
+  </button>
+
+  <div *ngIf="loading" class="alert alert-info">
+    Loading shows...
+  </div>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="!loading && !errorMessage && filteredShows.length === 0"
+       class="alert alert-warning">
+    No shows found.
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-3" *ngFor="let show of filteredShows">
+      <app-show-card [show]="show"></app-show-card>
+    </div>
+  </div>
+</div>

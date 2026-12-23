@@ -1,0 +1,27 @@
+<div class="container">
+  <div class="text-center py-5">
+    <h1 class="display-4 fw-bold">Welcome to TV Series Explorer</h1>
+    <p class="lead">
+      Discover your favourite TV shows, ratings, genres and episodes.
+    </p>
+    <a routerLink="/shows" class="btn btn-primary btn-lg">
+      Explore Shows
+    </a>
+  </div>
+
+  <h2 class="mb-4">Featured Shows</h2>
+
+  <div *ngIf="loading" class="text-center">
+    Loading shows...
+  </div>
+
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-3" *ngFor="let show of featuredShows">
+      <app-show-card [show]="show"></app-show-card>
+    </div>
+  </div>
+</div>

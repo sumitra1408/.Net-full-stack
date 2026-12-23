@@ -1,0 +1,12 @@
+.container {
+  min-height: 65vh;
+}
+
+h2 {
+  color: #243b55;
+  font-weight: bold;
+}
+
+.form-label {
+  font-weight: 600;
+}
