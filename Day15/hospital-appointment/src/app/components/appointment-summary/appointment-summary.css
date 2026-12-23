@@ -1,0 +1,32 @@
+
+.summary-card {
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.summary-card h5 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.summary-card h2 {
+  font-size: 35px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.total {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.confirmed {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.cancelled {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}

@@ -1,0 +1,14 @@
+
+.container {
+  padding-top: 20px;
+  padding-bottom: 30px;
+}
+
+hr {
+  border-color: #b0bec5;
+  opacity: 0.5;
+}
+
+h2 {
+  font-size: 30px;
+}

@@ -1,0 +1,61 @@
+
+<div class="container">
+
+  <div class="text-center mb-4">
+
+    <h2 class="text-primary fw-bold">
+      Hospital Appointment Management
+    </h2>
+
+    <p class="text-muted">
+      Book and manage your hospital appointments easily.
+    </p>
+
+  </div>
+
+  <!-- Parent accessing child methods -->
+
+  <div class="d-flex gap-2 flex-wrap mb-4">
+
+    <button
+      class="btn btn-outline-primary"
+      (click)="clearForm()">
+
+      Clear Appointment Form
+
+    </button>
+
+    <button
+      class="btn btn-outline-success"
+      (click)="focusPatientName()">
+
+      Focus Patient Name
+
+    </button>
+
+  </div>
+
+  <!-- Appointment Form Child -->
+
+  <app-appointment-form
+    (appointmentBooked)="addAppointment($event)">
+  </app-appointment-form>
+
+  <hr class="my-5">
+
+  <!-- Appointment Summary Child -->
+
+  <app-appointment-summary
+    [appointments]="appointments">
+  </app-appointment-summary>
+
+  <hr class="my-5">
+
+  <!-- Appointment List Child -->
+
+  <app-appointment-list
+    [appointments]="appointments"
+    (cancellationRequested)="cancelAppointment($event)">
+  </app-appointment-list>
+
+</div>

@@ -1,0 +1,58 @@
+
+<div class="container mt-4">
+
+  <div class="row align-items-center">
+
+    <div class="col-lg-6 mb-4">
+
+      <h1 class="text-primary fw-bold">
+        Welcome to {{ hospitalName }}
+      </h1>
+
+      <p class="lead mt-3">
+        {{ hospitalDescription }}
+      </p>
+
+      <h5 class="mt-4">Our Services</h5>
+
+      <ul>
+        <li>General Medicine</li>
+        <li>Cardiology</li>
+        <li>Dermatology</li>
+        <li>Orthopedics</li>
+        <li>Neurology</li>
+      </ul>
+
+      <button
+        class="btn btn-primary btn-lg mt-3"
+        (click)="bookAppointment()">
+
+        Book Appointment
+
+      </button>
+
+    </div>
+
+    <div class="col-lg-6">
+
+      <img
+        [src]="hospitalImage"
+        alt="Hospital Building"
+        class="img-fluid rounded shadow">
+
+    </div>
+
+  </div>
+
+  <div class="text-center mt-5">
+
+    <h2 class="text-primary">Why Choose Us?</h2>
+
+    <p>
+      Experienced Doctors | Modern Equipment |
+      Quality Treatment | Patient Care
+    </p>
+
+  </div>
+
+</div>
