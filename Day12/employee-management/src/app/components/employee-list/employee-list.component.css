@@ -1,0 +1,12 @@
+table {
+  margin-top: 15px;
+  background-color: white;
+}
+
+th, td {
+  vertical-align: middle;
+}
+
+button {
+  margin-bottom: 3px;
+}

@@ -1,0 +1,14 @@
+.login-container {
+  min-height: 75vh;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  border-radius: 12px;
+}
+
+h2 {
+  color: #243b55;
+  font-weight: bold;
+}

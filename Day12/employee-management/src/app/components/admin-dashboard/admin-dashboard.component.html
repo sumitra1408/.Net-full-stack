@@ -1,0 +1,23 @@
+<div class="container mt-4">
+
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Admin Dashboard</h2>
+    <span class="badge bg-primary fs-6">ADMIN</span>
+  </div>
+
+  <div class="alert alert-success">
+    Welcome, Admin! You have access to employee management.
+  </div>
+
+  <div class="card shadow-sm mb-4">
+    <div class="card-body">
+      <h5>Total Employees</h5>
+      <h2 class="text-primary">{{ employees.length }}</h2>
+    </div>
+  </div>
+
+  <h4 class="mb-3">Employee List</h4>
+
+  <app-employee-list [employees]="employees"></app-employee-list>
+
+</div>
