@@ -1,0 +1,148 @@
+<div class="container">
+
+  @if (application) {
+    <div class="card shadow">
+      <div class="card-header bg-primary text-white">
+        <h3>Application Details</h3>
+      </div>
+
+      <div class="card-body">
+
+        <h4 class="text-primary">Personal Information</h4>
+
+        <p><strong>Name:</strong>
+          {{ application.personalInformation.fullName | uppercase }}
+        </p>
+
+        <p><strong>Email:</strong>
+          {{ application.personalInformation.email }}
+        </p>
+
+        <p><strong>Phone:</strong>
+          {{ application.personalInformation.phone }}
+        </p>
+
+        <p><strong>Date of Birth:</strong>
+          {{ application.personalInformation.dateOfBirth | date:'longDate' }}
+        </p>
+
+        <p><strong>Gender:</strong>
+          {{ application.personalInformation.gender }}
+        </p>
+
+        <p><strong>Address:</strong>
+          {{ application.personalInformation.address }},
+          {{ application.personalInformation.city }}
+        </p>
+
+        <hr>
+
+        <h4 class="text-primary">Educational Information</h4>
+
+        <p><strong>Qualification:</strong>
+          {{ application.educationalInformation.qualification }}
+        </p>
+
+        <p><strong>Specialization:</strong>
+          {{ application.educationalInformation.specialization }}
+        </p>
+
+        <p><strong>College:</strong>
+          {{ application.educationalInformation.collegeName }}
+        </p>
+
+        <p><strong>Graduation Year:</strong>
+          {{ application.educationalInformation.graduationYear }}
+        </p>
+
+        <p><strong>Percentage:</strong>
+          {{ application.educationalInformation.percentage }}%
+        </p>
+
+        <hr>
+
+        <h4 class="text-primary">Professional Information</h4>
+
+        <p><strong>Job Role:</strong>
+          {{ application.professionalInformation.jobRole }}
+        </p>
+
+        <p><strong>Experience:</strong>
+          {{ application.professionalInformation.experienceType }}
+        </p>
+
+        <p><strong>Expected Salary:</strong>
+          {{ application.professionalInformation.expectedSalary | currency:'INR' }}
+        </p>
+
+        <p><strong>Preferred Location:</strong>
+          {{ application.professionalInformation.preferredLocation }}
+        </p>
+        <p><strong>Experience Level:</strong>
+            {{ application.professionalInformation.experienceType | experienceLabel }}
+        </p>
+
+        @if (application.professionalInformation.experienceType === 'Experienced') {
+          <p><strong>Previous Company:</strong>
+            {{ application.professionalInformation.previousCompany }}
+          </p>
+
+          <p><strong>Years of Experience:</strong>
+            {{ application.professionalInformation.yearsOfExperience }}
+          </p>
+
+          <p><strong>Notice Period:</strong>
+            {{ application.professionalInformation.noticePeriod }}
+          </p>
+        }
+
+        <hr>
+
+        <h4 class="text-primary">Technical Skills</h4>
+
+        @for (skill of application.skills; track $index) {
+          <span class="badge bg-success me-2 mb-2">
+            {{ skill.skillName }} - {{ skill.proficiency }}
+          </span>
+        }
+
+        <hr>
+
+        <h4 class="text-primary">Projects</h4>
+
+        @if (application.projects.length === 0) {
+          <p>No projects added.</p>
+        } @else {
+          @for (project of application.projects; track $index) {
+            <div class="border rounded p-3 mb-3">
+              <h5>{{ project.projectTitle }}</h5>
+              <p><strong>Technologies:</strong>
+                {{ project.technologiesUsed }}
+              </p>
+              <p>{{ project.projectDescription }}</p>
+              @if (project.githubUrl) {
+                <a [href]="project.githubUrl" target="_blank">
+                  View GitHub Repository
+                </a>
+              }
+            </div>
+          }
+        }
+
+        <a routerLink="/applications" class="btn btn-secondary mt-3">
+          Back to Applications
+        </a>
+
+      </div>
+    </div>
+  } @else {
+    <div class="alert alert-warning">
+      Application not found.
+    </div>
+
+    <a routerLink="/applications" class="btn btn-secondary">
+      Back to Applications
+    </a>
+  }
+
+</div>

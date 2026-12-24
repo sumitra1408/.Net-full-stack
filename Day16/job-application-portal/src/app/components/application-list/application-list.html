@@ -1,0 +1,85 @@
+<div class="container">
+  <h2 class="text-primary fw-bold text-center mb-4">
+    Submitted Applications
+  </h2>
+
+  <div class="row mb-4">
+    <div class="col-md-6 mb-2">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Search applicant by name"
+        [value]="searchText"
+        (input)="searchText = $any($event.target).value">
+    </div>
+
+    <div class="col-md-6 mb-2">
+      <select class="form-select"
+        (change)="selectedRole = $any($event.target).value">
+        <option value="">All Job Roles</option>
+        <option>Frontend Developer</option>
+        <option>Backend Developer</option>
+        <option>Full Stack Developer</option>
+        <option>Software Tester</option>
+        <option>Data Analyst</option>
+        <option>UI/UX Designer</option>
+      </select>
+    </div>
+  </div>
+
+  @if (filteredApplications.length === 0) {
+    <div class="alert alert-info text-center">
+      No Applications Found
+    </div>
+  } @else {
+    <div class="row">
+      @for (app of filteredApplications; track app.id) {
+        <div class="col-md-6 col-lg-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+
+              <h5 class="card-title text-primary">
+                {{ app.personalInformation.fullName }}
+              </h5>
+
+              <p><strong>Email:</strong>
+                {{ app.personalInformation.email }}
+              </p>
+
+              <p><strong>Qualification:</strong>
+                {{ app.educationalInformation.qualification }}
+              </p>
+
+              <p><strong>Job Role:</strong>
+                {{ app.professionalInformation.jobRole }}
+              </p>
+
+              <p><strong>Experience:</strong>
+                {{ app.professionalInformation.experienceType }}
+              </p>
+
+              <p><strong>Skills:</strong>
+                {{ app.skills.length }}
+              </p>
+
+              <p><strong>Expected Salary:</strong>
+                ₹{{ app.professionalInformation.expectedSalary }}
+              </p>
+
+              <a class="btn btn-primary btn-sm me-2"
+                [routerLink]="['/applications', app.id]">
+                View Details
+              </a>
+
+              <button class="btn btn-danger btn-sm"
+                (click)="deleteApplication(app.id)">
+                Delete
+              </button>
+
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  }
+</div>
