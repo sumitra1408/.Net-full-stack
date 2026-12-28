@@ -1,0 +1,15 @@
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfoInputs.cache
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.AssemblyInfo.cs
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.sourcelink.json
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.exe
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.deps.json
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.runtimeconfig.json
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\bin\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.dll
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\refint\CourierManagementSystem.dll
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.pdb
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\CourierManagementSystem.genruntimeconfig.cache
+C:\Users\sumit\OneDrive\Desktop\training\Day19\task1\CourierManagementSystem\obj\Debug\net10.0\ref\CourierManagementSystem.dll
